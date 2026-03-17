@@ -1,0 +1,1 @@
+{\n  "name": "my-app",\n  "version": "1.0.0",\n  "description": "Next.js Full-Stack App for Automatic Short Answer Question Generation",\n  "scripts": {\n    "dev": "next dev"\n  },\n  "dependencies": {\n    "next": "14.0.0",\n    "react": "latest",\n    "react-dom": "latest",\n    "typescript": "latest"\n  }\n}
